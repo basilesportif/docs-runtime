@@ -1,3 +1,5 @@
+
+
 # Runtime Docs
 An Urbit Foundation Production.
 
@@ -7,3 +9,4 @@ An Urbit Foundation Production.
 
 ## Runtime
 * [Runtime Experimental Workflow](runtime1_workflow.md)
+* [Playcore install script](src/playcore/install.sh)
